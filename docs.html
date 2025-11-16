@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分类汇总工具 - 文档中心</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+        .header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+        .card-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .card h2 {
+            color: #333;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .card .btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+        .card .btn:hover {
+            background: #5568d3;
+        }
+        .app-card {
+            grid-column: 1 / -1;
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            text-align: center;
+        }
+        .app-card h2 {
+            color: white;
+        }
+        .app-card p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        .app-card .btn {
+            background: white;
+            color: #4CAF50;
+            font-size: 18px;
+            padding: 15px 40px;
+            font-weight: bold;
+        }
+        .app-card .btn:hover {
+            background: #f0f0f0;
+        }
+        .server-info {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            color: white;
+        }
+        .server-info h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .server-info a {
+            color: #ffd700;
+            text-decoration: none;
+            font-size: 16px;
+            display: block;
+            margin: 5px 0;
+        }
+        .server-info a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📦 分类汇总工具</h1>
+            <p>商品分类汇总统计小程序 - 文档中心</p>
+        </div>
+
+        <div class="server-info">
+            <h3>🌐 服务器已启动，可立即使用：</h3>
+            <a href="http://192.168.1.233:8000/index.html" target="_blank">http://192.168.1.233:8000</a>
+            <a href="http://192.168.147.1:8000/index.html" target="_blank">http://192.168.147.1:8000</a>
+            <a href="http://192.168.150.1:8000/index.html" target="_blank">http://192.168.150.1:8000</a>
+            <p style="margin-top: 10px; font-size: 14px;">👆 用手机浏览器打开任意链接，然后添加到主屏幕</p>
+        </div>
+
+        <div class="card-grid">
+            <div class="card app-card">
+                <div class="card-icon">🚀</div>
+                <h2>立即开始使用</h2>
+                <p>点击下方按钮打开应用，或用手机扫码访问</p>
+                <a href="index.html" class="btn">打开应用</a>
+            </div>
+
+            <div class="card" onclick="window.open('START.md')">
+                <div class="card-icon">⚡</div>
+                <h2>5分钟快速部署</h2>
+                <p>最简单的部署方法，3种方式任选，快速上手使用应用</p>
+                <a href="START.md" class="btn">查看指南</a>
+            </div>
+
+            <div class="card" onclick="window.open('DEPLOYMENT.md')">
+                <div class="card-icon">📱</div>
+                <h2>完整部署文档</h2>
+                <p>详细的安卓和苹果手机部署教程，包含4种部署方式和问题解决</p>
+                <a href="DEPLOYMENT.md" class="btn">阅读文档</a>
+            </div>
+
+            <div class="card" onclick="window.open('QUICK_APK.md')" style="border: 2px solid #4CAF50;">
+                <div class="card-icon">🤖</div>
+                <h2>安卓APK快速生成</h2>
+                <p>10分钟生成安卓APK，支持离线使用，像普通APP一样安装</p>
+                <a href="QUICK_APK.md" class="btn">生成APK</a>
+            </div>
+
+            <div class="card" onclick="window.open('ANDROID_DEPLOYMENT.md')">
+                <div class="card-icon">📲</div>
+                <h2>安卓完整部署指南</h2>
+                <p>4种安卓部署方法详解，包括APK打包、本地文件访问等</p>
+                <a href="ANDROID_DEPLOYMENT.md" class="btn">查看详情</a>
+            </div>
+
+            <div class="card" onclick="window.open('QUICKSTART.md')">
+                <div class="card-icon">📝</div>
+                <h2>使用教程</h2>
+                <p>如何输入商品、配置分类、查看汇总结果的详细说明</p>
+                <a href="QUICKSTART.md" class="btn">学习使用</a>
+            </div>
+
+            <div class="card" onclick="window.open('README.md')">
+                <div class="card-icon">📖</div>
+                <h2>项目说明</h2>
+                <p>项目介绍、功能特点、技术栈、安装说明等详细信息</p>
+                <a href="README.md" class="btn">了解详情</a>
+            </div>
+
+            <div class="card" onclick="window.open('FILES.md')">
+                <div class="card-icon">📂</div>
+                <h2>文件说明</h2>
+                <p>所有项目文件的详细说明、依赖关系和修改指南</p>
+                <a href="FILES.md" class="btn">查看文件</a>
+            </div>
+
+            <div class="card" onclick="alert('打开项目文件夹即可查看所有源代码')">
+                <div class="card-icon">💻</div>
+                <h2>源代码</h2>
+                <p>HTML、CSS、JavaScript源代码，可自由修改和扩展</p>
+                <a href="#" class="btn">查看代码</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>分类汇总工具 v1.0.0 | 2024年11月16日</p>
+            <p>纯前端PWA应用，支持离线使用</p>
+        </div>
+    </div>
+
+    <script>
+        // 检测是否在移动设备上
+        if (/Android|webOS|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+            // 移动设备上直接打开应用
+            if (confirm('检测到您在移动设备上，是否直接打开应用？')) {
+                window.location.href = 'index.html';
+            }
+        }
+    </script>
+</body>
+</html>
